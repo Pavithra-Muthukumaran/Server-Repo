@@ -19,6 +19,7 @@
   },
   "homepage": "https://github.com/Pavithra-Muthukumaran/Server-Repo#readme",
   "dependencies": {
+    "express": "^5.1.0",
     "moment": "^2.30.1"
   }
 }
